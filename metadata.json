@@ -1,0 +1,6 @@
+{
+  "name": "AaplaCreator",
+  "description": "Maharashtra-focused influencer marketing and brand collaboration marketplace connecting regional creators with businesses under a transparent 5% commission model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
